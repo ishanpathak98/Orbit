@@ -1,0 +1,17 @@
+{
+  "name": "orbit",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "workspaces": ["apps/api", "apps/web"],
+  "scripts": {
+    "dev": "bun run --filter '*' dev",
+    "dev:api": "bun --cwd apps/api run dev",
+    "dev:web": "bun --cwd apps/web run dev",
+    "migrate": "bun --cwd apps/api run migrate",
+    "seed": "bun --cwd apps/api run seed",
+    "test": "bun --cwd apps/api run test",
+    "typecheck": "bun --cwd apps/api run typecheck && bun --cwd apps/web run typecheck",
+    "build:web": "bun --cwd apps/web run build"
+  }
+}

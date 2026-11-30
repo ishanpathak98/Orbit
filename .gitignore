@@ -1,0 +1,15 @@
+node_modules/
+.env
+.env.local
+*.log
+logs/
+data/pglite/
+data/*.db
+factory-projects/
+apps/web/dist/
+apps/web/.vite/
+apps/api/.orbit/
+.DS_Store
+Thumbs.db
+*.tsbuildinfo
+next-env.d.ts
